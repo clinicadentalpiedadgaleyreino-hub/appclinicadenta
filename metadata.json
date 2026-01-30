@@ -1,0 +1,7 @@
+{
+  "name": "DentaSAP - Dental Management Pro",
+  "description": "A comprehensive dental clinic management system inspired by SAP Business One, featuring patient records, dentist commissions, visual agenda, and a full treatment-to-invoice workflow.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
